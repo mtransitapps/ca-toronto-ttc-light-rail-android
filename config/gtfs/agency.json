@@ -1,5 +1,10 @@
 {
   "target_route_type_id": 0,
+  "other_known_route_type_ids": [
+    1,
+    3
+  ],
+  "other_known_route_type_ids_comment": "Subway & Bus agency module(s) released",
   "extended_target_route_type_id": "900",
   "extended_target_route_type_id_comment": "Tram service (Streetcar)",
   "default_color": "ED1C24",
